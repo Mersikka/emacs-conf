@@ -1,0 +1,10 @@
+.cache/
+.dap-breakpoints
+.lsp-session-v1
+auto-save-list/
+eln-cache/
+elpa/
+games/
+init.el~
+tramp
+transient/
